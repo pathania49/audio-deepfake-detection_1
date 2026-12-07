@@ -8,4 +8,4 @@ data/
 *.npy
 *.pt
 !backend/model_v2.pt
-.DS_Store
+.DS_Store.vscode/
